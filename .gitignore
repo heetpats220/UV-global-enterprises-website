@@ -1,0 +1,14 @@
+# Private server configuration and environment secrets
+/api/config.php
+.env
+.env.*
+!.env.example
+
+# Temporary diagnostics and logs
+/api/check-config.php
+*.log
+
+# Local editor / operating-system files
+.DS_Store
+Thumbs.db
+.vscode/

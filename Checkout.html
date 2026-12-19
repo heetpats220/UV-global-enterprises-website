@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | UV Global Enterprises</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container topbar-inner"><span>Connecting Indian craftsmanship with the world</span>
+            <div><a href="tel:+917389125368">+91 73891 25368</a><span class="top-divider">|</span><a
+                    href="mailto:info@uvglobalenterprises.com">info@uvglobalenterprises.com</a></div>
+        </div>
+    </div>
+    <header class="site-header">
+        <div class="container nav-wrap"><a class="brand" href="index.html"><img src="assets/images/uv-global-logo.png"
+                    alt="UV Global Enterprises"></a><button class="menu-toggle" aria-label="Open navigation"
+                aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About Us</a><a
+                    href="products.html">Products</a><a class="active" href="shop.html">Shop</a><a href="contact.html"
+                    class="nav-cta">Get in Touch <span>↗</span></a></nav>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero checkout-hero">
+            <div class="container">
+                <p class="eyebrow light">ORDER CHECKOUT</p>
+                <h1>Review &amp; <em>place order.</em></h1>
+                <p>Verify your selected products and enter your delivery details below.</p>
+                <a class="text-link light-link checkout-back" href="shop.html">← Back to Shop</a>
+            </div>
+        </section>
+
+        <section class="section-pad">
+            <div class="container checkout-grid">
+                <form class="checkout-form-card" id="checkoutForm">
+                    <p class="eyebrow">BILLING &amp; SHIPPING DETAILS</p>
+                    <h2>Delivery <em>information.</em></h2>
+
+                    <div class="form-row">
+                        <label>First Name
+                            <input type="text" name="firstName" placeholder="First name" autocomplete="given-name"
+                                required>
+                        </label>
+                        <label>Last Name
+                            <input type="text" name="lastName" placeholder="Last name" autocomplete="family-name"
+                                required>
+                        </label>
+                    </div>
+
+                    <div class="form-row">
+                        <label>Email
+                            <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                        </label>
+                        <label>Mobile No.
+                            <input type="tel" name="mobile" placeholder="+91 98765 43210" autocomplete="tel"
+                                pattern="[0-9+\s-]{7,15}" required>
+                        </label>
+                    </div>
+
+                    <label>Country
+                        <select name="country" autocomplete="country-name" required>
+                            <option value="India" selected>India</option>
+                            <option value="United States">United States</option>
+                            <option value="United Kingdom">United Kingdom</option>
+                            <option value="United Arab Emirates">United Arab Emirates</option>
+                            <option value="Germany">Germany</option>
+                            <option value="Australia">Australia</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </label>
+
+                    <label>Address
+                        <textarea name="address" rows="2" placeholder="House / Flat No., Street, Area, Landmark"
+                            autocomplete="street-address" required></textarea>
+                    </label>
+
+                    <div class="form-row">
+                        <label>City
+                            <input type="text" name="city" placeholder="City" autocomplete="address-level2" required>
+                        </label>
+                        <label>State
+                            <input type="text" name="state" placeholder="State" autocomplete="address-level1" required>
+                        </label>
+                    </div>
+
+                    <label>Pincode
+                        <input type="text" name="pincode" inputmode="numeric" placeholder="e.g. 452001"
+                            autocomplete="postal-code" pattern="[0-9A-Za-z\s-]{4,10}" required>
+                    </label>
+
+                    <button class="btn btn-gold checkout-pay-btn" id="payNowBtn" type="submit">Pay Now
+                        <span>↗</span></button>
+                    <p class="form-status" id="checkoutStatus" aria-live="polite"></p>
+                    <div class="checkout-success" id="paymentSuccessBox" hidden></div>
+                </form>
+
+                <aside class="checkout-summary-card" aria-label="Order summary">
+                    <div class="checkout-summary-head">
+                        <div>
+                            <p class="eyebrow">ORDER SUMMARY</p>
+                            <h3>Your Cart</h3>
+                        </div>
+                        <span class="checkout-count" id="checkoutItemCount">0 items</span>
+                    </div>
+
+                    <div class="checkout-items" id="checkoutItems">
+                        <p class="cart-empty">Your cart is empty. <a class="text-link" href="shop.html">Return to Shop
+                                →</a></p>
+                    </div>
+
+                    <div class="checkout-totals">
+                        <div class="checkout-total-row">
+                            <span>Subtotal</span>
+                            <span id="checkoutSubtotal">₹0.00</span>
+                        </div>
+                        <div class="checkout-total-row grand">
+                            <strong>Total Payable</strong>
+                            <strong id="checkoutTotal">₹0.00</strong>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand"><img src="assets/images/uv-global-logo.png" alt="UV Global Enterprises">
+                <p>Connecting world markets through Indian traditions and craftsmanship.</p>
+            </div>
+            <div class="footer-col">
+                <h4>EXPLORE</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a
+                    href="products.html">Products</a><a href="shop.html">Shop</a><a href="contact.html">Contact Us</a><a
+                    href="return-refund-policy.html">Return and Refund Policy</a><a href="privacy-policy.html">Privacy
+                    Policy</a>
+            </div>
+            <div class="footer-col">
+                <h4>OUR CATEGORIES</h4><a href="products.html">Jute Bags</a><a href="products.html">Agarbatti &amp;
+                    Dhoopbatti</a><a href="products.html">Brass Items</a><a href="products.html">Pooja Samagri</a>
+            </div>
+            <div class="footer-col footer-contact">
+                <h4>GET IN TOUCH</h4>
+                <p>304 Krishna Tower, janjeer wala square Indore MP 452001</p><a
+                    href="tel:+917389125368">+917389125368</a><a
+                    href="mailto:info@uvglobalenterprises.com">info@uvglobalenterprises.com</a><a
+                    href="mailto:uvglobalenterprises@gmail.com">uvglobalenterprises@gmail.com</a>
+            </div>
+        </div>
+        <div class="container footer-bottom"><span>© <span id="year"></span> UV Global Enterprises. All rights
+                reserved.</span><span>UDHYAM -MP-23-0302916 · GST: 23FVEPP9517H1ZA</span><a href="#top">BACK TO TOP
+                ↑</a></div>
+    </footer>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
